@@ -1,29 +1,24 @@
-CSE 327 
-Software Engineering 
-North-South University 
+----
+CSE 327 Software Engineering 
+
+----
+----
 Course Instructor: Md. Musfique Anwar (Mma1) 
-
+North-South University
 ----
-. Name	ID
-
---------
-
 ----
 
-----
-. MD. Mukith Al Alim	1711376042 
 
-----
-----
-. Ashddin Huq  	1632482042
+ MD. Mukith Al Alim	1711376042 
 
-----
-----
-. Ferdousi Jamal Uddin	1813365642
 
-----
-----
-. Mahin Asef 	1520182042
+ Ashddin Huq  	        1632482042
 
-----
+
+ Ferdousi Jamal Uddin	1813365642
+
+
+ Mahin Asef 	        1520182042
+
+
 
