@@ -249,6 +249,11 @@ So that it will be helpful to manage for the authorized admin users.
 * User’s personal information will be safely kept for extreme security measures.
 * Transaction safety of users will be ensured.
 * The website will use Renewable energy powered servers which ensures environmental safety.  
+### 3.2.3 Security Requirements  
+* SSL Certificates encrypts sensitive information to ensure that any data is unreadable to everyone other than the destination server.
+* Users will be able to access only their own personal information and not of other users.
+* They cannot edit or modify anything except their personal and some other information. As we have different types of users so every user has access constraints. Donates will be handled through a secure server to ensure the protection of the user’s credit card and personal information.
+  
 
 
 
