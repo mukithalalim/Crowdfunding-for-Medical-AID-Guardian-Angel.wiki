@@ -18,7 +18,21 @@ The primary use will be crowd funding expensive medical treatments. There will b
 •	Donor
 •	Seeker
 Donor: A user will only be able to donate. They will not be able to post for help.
-Seeker: A user will only be able to receive donations. They can never donate.
+Seeker: A user will only be able to receive donations. They can never donate.  
+### 1.4	Product Scope
+
+Our idea is not new or unique in any particular way. We have been collecting donations for medical treatments for as far back we can remember. This was primary done in public places.
+We intend to use this concept but adopt it to its modern counterpart, ‘Online Crowd Funding’. Internet has brought the world closer and exponentially accelerated Globalization. The state of life for all of mankind is not the same. If only those who are well off could help those who are in need, then the world would truly be a better place for all of us.
+People form first world countries will be able to help those who are from third world and developing nations. All of this in the speed of light! That is our scope.  
+### 1.5	Risk Definition
+
+
+The main risk factor in this will be the same, that has always been in any endeavor man has ever taken. Man’s ill intent.
+There will be scammers, who will try to con unsuspecting users. We expect to see other online transection hacks as well.
+We still believe that with proper maintenance, the efficiency will outweigh the risk.
+ 
+
+
  
 
 
