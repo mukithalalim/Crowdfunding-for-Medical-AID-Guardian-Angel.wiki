@@ -252,7 +252,9 @@ So that it will be helpful to manage for the authorized admin users.
 ### 3.2.3 Security Requirements  
 * SSL Certificates encrypts sensitive information to ensure that any data is unreadable to everyone other than the destination server.
 * Users will be able to access only their own personal information and not of other users.
-* They cannot edit or modify anything except their personal and some other information. As we have different types of users so every user has access constraints. Donates will be handled through a secure server to ensure the protection of the user’s credit card and personal information.
+* They cannot edit or modify anything except their personal and some other information. As we have different types of users so every user has access constraints. Donates will be handled through a secure server to ensure the protection of the user’s credit card and personal information.  
+### 3.2.4 Error Handling  
+Any type of errors should be automatically detected and fixing must be immediate. However, if few unexpected errors occur an error message will be provided to keep the user interested and engaged with the website rather than leaving them. Also using prompts to take them back to other areas of the site will be included. Personalized error messages will be provided to make them part of the website to keep the users logged in.
   
 
 
