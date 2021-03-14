@@ -34,7 +34,36 @@ We still believe that with proper maintenance, the efficiency will outweigh the 
 ### Overall Description  
 The main aim of "Crowd Funding" is to create a secure link between the donors and the helpless family or person. We have a lot of valuable options here that will assist the Seeker in a number of ways. We're also attempting to construct a simple/user-friendly interface for those who are unfamiliar with websites and web materials. This initiative would enhance the quality of life. We've combined a few ideas here.
 
-Like fundraising management, user usability (a donor can see his total contribution and the input of the person he helped), and better user experience (those needing support from others can post their issue with some facts so they can quickly get help from a donor). We are all conscious that life is a tough place. Some people are having a lot of trouble with their medical problems, and as well as other critical issues. They may use this forum to obtain assistance from people who really want to support others. That, we assume, would be extremely beneficial to our users. We are confident in our abilities, despite the fact that we are new to this. We assume that this application would usher in a revolution for Bangladesh's generous and Seeker people.
+Like fundraising management, user usability (a donor can see his total contribution and the input of the person he helped), and better user experience (those needing support from others can post their issue with some facts so they can quickly get help from a donor). We are all conscious that life is a tough place. Some people are having a lot of trouble with their medical problems, and as well as other critical issues. They may use this forum to obtain assistance from people who really want to support others. That, we assume, would be extremely beneficial to our users. We are confident in our abilities, despite the fact that we are new to this. We assume that this application would usher in a revolution for Bangladesh's generous and Seeker people.  
+### 2.1	User Classes and Characteristics
+
+Three forms of identities would be able to manipulate the system: 
+
+• Project Owner 
+• Admin Panel 
+• Project Communication Manager 
+• Developers 
+
+
+The project is owned by: The project's owner has complete access to all of the materials. If the owner desires, he may use developers to make some changes to the project. He also has the option of selling the project to others. In other words, He has the authority to make any project-related decision. 
+
+Admin Panel: In a project, there may be one or more administrators. It is determined by the owner. The project's operation is controlled by the admin, who has access to the central system. If the system administrator so desires, he may make improvements to the system's central database. If the owner requests it, he may update the project. He has the authority to oversee all project problems and make improvements if anything needs to be upgraded.
+
+He's the Communication Manager, and he's in charge of what's going on in the system. He, for example, keeps track of the operation, the project's viewpoints, how it functions, and how users and doctors communicate. In a few words. He is only responsible for tracking the project's activities and informing the owner/administrator of any monitoring changes.
+
+
+
+Developers: Developers simply work to develop the product, as if they have the ability to modify the project's theme and make design improvements in a specific part of the framework. Add new functionality to it, and so forth. Developers, on the other hand, have drawbacks, such as not having complete access to the device as an administrator or owner. The only thing one can do is to improve the system according to the wishes of the owner and administrator.
+
+Our primary users would be these characters, despite the fact that it is an online-based system:
+
+i. Donor
+ii. Helpless Person.
+
+Donor: These users are those people who are very much interested or searching for a reliable source to help other helpless people. They can search for the aid over here and give those people the aid instantly. They are the main part of this project and they have more flexibility to do their work by this project.
+
+Helpless Person: These users are those people who are searching for aid and seek help from others. These users can post their problem with potential prove in this platform and find their help for health, education and other stuffs. 
+
 
 
 
