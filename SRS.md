@@ -15,9 +15,11 @@ Primarily USA, Canada, UK, Australia, counties in the EU will be our main focus 
 ### 1.3	Intended Use
 
 The primary use will be crowd funding expensive medical treatments. There will be two types of users.
-•	Donor
-•	Seeker
+1. Donor
+2. Seeker  
+
 Donor: A user will only be able to donate. They will not be able to post for help.
+
 Seeker: A user will only be able to receive donations. They can never donate.  
 ### 1.4	Product Scope
 
@@ -39,10 +41,10 @@ Like fundraising management, user usability (a donor can see his total contribut
 
 Three forms of identities would be able to manipulate the system: 
 
-• Project Owner 
-• Admin Panel 
-• Project Communication Manager 
-• Developers 
+* Project Owner 
+* Admin Panel 
+* Project Communication Manager 
+* Developers 
 
 
 The project is owned by: The project's owner has complete access to all of the materials. If the owner desires, he may use developers to make some changes to the project. He also has the option of selling the project to others. In other words, He has the authority to make any project-related decision. 
@@ -57,19 +59,19 @@ Developers: Developers simply work to develop the product, as if they have the a
 
 Our primary users would be these characters, despite the fact that it is an online-based system:
 
-i. Donor
-ii. Helpless Person.
+1. Donor
+2. Seeker
 
 Donor: These users are those people who are very much interested or searching for a reliable source to help other helpless people. They can search for the aid over here and give those people the aid instantly. They are the main part of this project and they have more flexibility to do their work by this project.
 
-Helpless Person: These users are those people who are searching for aid and seek help from others. These users can post their problem with potential prove in this platform and find their help for health, education and other stuffs.  
+Seeker: These users are those people who are searching for aid and seek help from others. These users can post their problem with potential prove in this platform and find their help for health, education and other stuffs.  
 ### 2.2	User Needs
 
 The following are user criteria based on our users:
 
 Donor: This segment was created with the needs of the donor in mind. Donors can use video calls to connect with clients (e.g., the Zoom / MEET application). Donors will use this tool to check on the clients' personal problems. It will also assist them in handling their clients. They can also access personal information about customers, such as names and addresses, and contact them directly if they want. 
 
-Helpless Person: This segment was created with the needs of the help seeker person in mind. They can express their problem with how much prove he or she wants to give to understanding the urgency of help. They can give their greetings and feedback after receiving the help who donate.  
+Seeker: This segment was created with the needs of the help seeker person in mind. They can express their problem with how much prove he or she wants to give to understanding the urgency of help. They can give their greetings and feedback after receiving the help who donate.  
 ### 2.3	Operating Environment
 
 The main motive of our Medical Aid Crowdfunding Project is to assist those in need of medical assistance, where the contributor may help by raising money or by providing donations to any cause of choice. With this in mind, we have made our web application site available to all users free of cost. 
