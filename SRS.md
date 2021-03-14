@@ -103,7 +103,7 @@ There are a few inevitable limitations that have been taken into consideration w
 * Due to the fact that it is a virtual online donation platform, there is a chance that people will be able to donate more.  
 ## Chapter 3  
 ### Requirements  
-**Specific Requirements **
+**Specific Requirements**
 
 There are mainly two types of requirements. 
 * Functional Requirements 
@@ -121,7 +121,7 @@ As a user,
 I want to register my identity 
 So that I can use all the features of this web application.
 
-Confirmation/ Acceptance: 
+**Confirmation/ Acceptance:**
 * User (Donor / Seeker) has to input of his/ her identity (user id, full name, email, password, phone no, address, age, gender, etc.). 
 * User (Donor) can set their occupation, financial status. 
 * User (Donor) can link their bank account to their account.  
@@ -130,7 +130,128 @@ Confirmation/ Acceptance:
 * If the registration information doesn’t match all the criteria, the user won’t be able to register. 
 * After the registration, the user will get a confirmation email to the provided email. 
 * User can also be signed up through a google/ Facebook account, but have to verify after registration.
-* After successful registration, the user can avail themselves of the designated features of the web application. 
+* After successful registration, the user can avail themselves of the designated features of the web application.
+  
+**Login:**
+	
+As a user, 
+I want to login 
+So that I can use the services of the application.
+
+**Confirmation/ Acceptance:**
+* In the sign-up process, a user has to give one unique user id and a strong password.
+* User (both) have to input the correct user id and password to login. 
+* If the user inputs the wrong id/pass, they won’t be able to login. 
+* User can click forget password button when they forgot it. 
+* User can reset password through email or phone number. 
+
+
+**User Profile:**
+
+As a user (both),
+I want to have my user profile 
+So that I can input my personal data and edit it manually. 
+
+**Confirmation/Acceptance:**
+* User can add all the basic information to their profile.
+* User can link their bank account to their profile.
+* Users (Donor) can look after their donated amount.  
+* Users (Seeker) can add several issues/problems to their profile. 
+* Users can edit their profile manually. 
+* Users can upload his/her profile pictures. 
+
+
+**Post and share:**
+
+As a user,
+I want to post blog of different issues
+So that I can be helped. 
+
+**Confirmation/Acceptance:**
+* User (Recipient) can make his post visible to everyone. 
+* User can upload photo or videos to their Aid request post. 
+* User can upload various medical documents to the Aid request post.  
+* User can share the post on various social media. 
+
+
+**Aid Request:**
+
+As a user (donor),
+I want to view the people who request for help 
+So that can I get helpless people more quickly. 
+
+**Confirmation/Acceptance**
+* The user should find all the requested help to Aid request button. 
+* User can help people by clicking the request window. 
+* User can find all the helpless people together. 
+
+**Search bar:** 
+
+As a user (both), 
+I want to search people by their ID or name 
+So that I can track them more quickly.
+
+**Confirmation/Acceptance** 
+* User can search any people through the search bar. 
+* The people who are being searched has to have a user profile.  
+* User has to search them by their id or name. 
+* User can write the name of people and the search bar will suggest one. 
+* The function is not case sensitive.
+* The search bar also suggests a previous search result.  
+
+
+**Donate:**
+
+As a user (Donor), 
+I want to donate to a cause
+So that I can help.
+
+**Confirmation/Acceptance**
+* User can donate by clicking on the donate button.
+* User can donate through a bank account or credit card. 
+* User can also donate through Bkash and another online platform. 
+* User has to be signed in to their specific account to donate. 
+* User can link their bank account for bank transaction.
+* All the requirement must be followed by the user, otherwise, the payment method would be cancelled.  
+
+**Donation Insights:**
+
+As a user (Donor),
+I want to view donation insights of every post
+So that I could donate further amount. 
+
+**Confirmation/Acceptance**
+* User can see the donation insights of every post. 
+* User can make further donation. 
+
+
+**Admin user:**
+
+As an Admin user, 
+I want to have full control over the web application  
+So that it will be helpful to manage for the authorized admin users.
+
+**Confirmation/Acceptance**
+* An authorized login option full name, ID and password. 
+* An email Notification over every login. 
+* A stop request option where the admin has to specify the number of requests, after that the request will be stopped until the admin finish previewing every request. 
+* Specific id generates for every user. 
+* Filter option for every post. 
+* Ban user option for violation rules.  
+## 3.2	Non-Functional Requirements  
+### 3.2.1 Performance Requirements  
+* The system has to be able to deal with a large number of requests and queries swiftly without getting the system lagged.
+* Response time for search, getting any queries and also submitting information will be quick and swift. Responses must not take more than a few seconds.
+* The system will be built and designed with keeping easy accessibility in focus. It has to be user friendly. Fewer bugs will necessarily improve much smooth use.
+* The system shall be available to users 24 hours a day, 7 days a week. For maintenance not more than one hour a week should be needed.  
+### 3.2.2 Safety Requirements  
+* No harmful content will be permitted which can offend users in any way.
+* User’s personal information will be safely kept for extreme security measures.
+* Transaction safety of users will be ensured.
+* The website will use Renewable energy powered servers which ensures environmental safety.  
+
+
+
 
 
  
