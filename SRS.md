@@ -81,6 +81,19 @@ The Operating Environment for our web application, Guardian Angel includes:
 * Programming Language (backend): Python
 * Database Configuration: MySQL 
 * Payment Gateway  
+### 2.4	Constraints
+
+
+There are a few inevitable limitations that have been taken into consideration when creating the crowdfunding medical aid web application and amongst them some of which includes, 
+
+* Use of English language only (US and UK English), no support for multiple languages. 
+* Availability of internet connection is required. As it is a web-based app it cannot be used offline because of the continuous input of data of the users. Any form of internet problems may disable the online payment methods.
+* Less chances of the maintenance of storing the backup information. 
+* Chances of fraudulent behavior from the users asking for donations pretending to be helpless or incapable. 
+* Possibilities of Cyberattacks by Cybercriminals.
+* Possible technical problems endured during online payments. 
+* Security and Identity Theft Concerns. 
+
 
 
 
