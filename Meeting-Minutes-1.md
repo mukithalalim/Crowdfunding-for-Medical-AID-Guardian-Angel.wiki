@@ -1,11 +1,12 @@
-# Meeting Minutes 1  
-Date/Location: 14-March-2021, LOCATION – Google-meet  
+  
+**Date/Location:** 14-March-2021, LOCATION – Google-meet  
 
-Attendees: Mahin Asef (MA), Md. Mukith Al Alim (MH), Ferdousi Jamal Uddin (FJ), Ashddin Huq (AH)  
+**Attendees:** Mahin Asef (MA), Md. Mukith Al Alim (MH), Ferdousi Jamal Uddin (FJ), Ashddin Huq (AH)  
 
-Start Time: 11:31 PM
+**Start Time:** 11:31 PM
 
-End Time: 12:56 AM
+**End Time:** 12:56 AM
+
 
 ### Decisions
 
@@ -28,4 +29,16 @@ End Time: 12:56 AM
 * (MA) will look into the UI/UX design of the project.
 * (FJ) and (MH) will look into the tools/library (for implementation purposes) that the team will use in the project.
 * (MH) will look into the API integration.
-* (FJ), (MA), (MH) and (AH) will look into payment gateway.
+* (FJ), (MA), (MH) and (AH) will look into payment gateway.  
+
+### Action	        Allocated team member(s)	        Deadline  
+
+* Action-1	         ( AH )	                       27/03/2021
+* Action-2	     ( MH, FJ, AH )	               03/04/2021
+* Action-3	        ( AH )	                       10/04/2021
+* Action-4	 ( FJ, MA, MH, AH )	               17/04/2021
+* Action-5	        ( MA )	                       24/04/2021
+* Action-6	      ( FJ, MH )	                1/05/2021
+* Action-7	        ( MH )	                        8/05/2021
+* Action-8	  ( FJ, MA, MH, AH )	               15/05/2021
+
