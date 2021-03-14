@@ -3,7 +3,7 @@
 
 **Attendees:** Mahin Asef (MA), Md. Mukith Al Alim (MH), Ferdousi Jamal Uddin (FJ), Ashddin Huq (AH)  
 
-**Start Time:** 11:31 PM
+**Start Time:** 11:32 PM
 
 **End Time:** 12:56 AM
 
