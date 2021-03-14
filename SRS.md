@@ -11,6 +11,15 @@ The primary purpose of ‘Guardian Angel’ is to provide medical funding to tho
 ### 1.2	Intended Audience
 
 Our main target demographic for donations, is the first world counties. And this donation will mainly be provided to the demographic of third world countries and developing nations. ## 
-Primarily USA, Canada, UK, Australia, counties in the EU will be our main focus for donations. Initially, Bangladesh will be the target demographic for receiving the donations. Gradually it will expand to include other countries.
+Primarily USA, Canada, UK, Australia, counties in the EU will be our main focus for donations. Initially, Bangladesh will be the target demographic for receiving the donations. Gradually it will expand to include other countries.  
+### 1.3	Intended Use
+
+The primary use will be crowd funding expensive medical treatments. There will be two types of users.
+•	Donor
+•	Seeker
+Donor: A user will only be able to donate. They will not be able to post for help.
+Seeker: A user will only be able to receive donations. They can never donate.
+ 
+
 
 
