@@ -62,7 +62,15 @@ ii. Helpless Person.
 
 Donor: These users are those people who are very much interested or searching for a reliable source to help other helpless people. They can search for the aid over here and give those people the aid instantly. They are the main part of this project and they have more flexibility to do their work by this project.
 
-Helpless Person: These users are those people who are searching for aid and seek help from others. These users can post their problem with potential prove in this platform and find their help for health, education and other stuffs. 
+Helpless Person: These users are those people who are searching for aid and seek help from others. These users can post their problem with potential prove in this platform and find their help for health, education and other stuffs.  
+### 2.2	User Needs
+
+The following are user criteria based on our users:
+
+Donor: This segment was created with the needs of the donor in mind. Donors can use video calls to connect with clients (e.g., the Zoom / MEET application). Donors will use this tool to check on the clients' personal problems. It will also assist them in handling their clients. They can also access personal information about customers, such as names and addresses, and contact them directly if they want. 
+
+Helpless Person: This segment was created with the needs of the help seeker person in mind. They can express their problem with how much prove he or she wants to give to understanding the urgency of help. They can give their greetings and feedback after receiving the help who donate. 
+
 
 
 
