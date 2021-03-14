@@ -69,7 +69,20 @@ The following are user criteria based on our users:
 
 Donor: This segment was created with the needs of the donor in mind. Donors can use video calls to connect with clients (e.g., the Zoom / MEET application). Donors will use this tool to check on the clients' personal problems. It will also assist them in handling their clients. They can also access personal information about customers, such as names and addresses, and contact them directly if they want. 
 
-Helpless Person: This segment was created with the needs of the help seeker person in mind. They can express their problem with how much prove he or she wants to give to understanding the urgency of help. They can give their greetings and feedback after receiving the help who donate. 
+Helpless Person: This segment was created with the needs of the help seeker person in mind. They can express their problem with how much prove he or she wants to give to understanding the urgency of help. They can give their greetings and feedback after receiving the help who donate.  
+### 2.3	Operating Environment
+
+The main motive of our Medical Aid Crowdfunding Project is to assist those in need of medical assistance, where the contributor may help by raising money or by providing donations to any cause of choice. With this in mind, we have made our web application site available to all users free of cost. 
+The Operating Environment for our web application, Guardian Angel includes:
+
+* Operating System: Windows (all versions) and Linux operating systems.
+* Framework: Django
+* Design (frontend) : HTML and CSS 
+* Programming Language (backend): Python
+* Database Configuration: MySQL 
+* Payment Gateway  
+
+
 
 
 
