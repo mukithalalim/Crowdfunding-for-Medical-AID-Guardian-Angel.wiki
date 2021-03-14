@@ -1,4 +1,3 @@
-# Meeting Agenda 1
 
 **Date/Location:** 14-March-2021 at 11:32 PM in Google-meet
 
