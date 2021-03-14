@@ -29,7 +29,15 @@ People form first world countries will be able to help those who are from third 
 
 The main risk factor in this will be the same, that has always been in any endeavor man has ever taken. Man’s ill intent.
 There will be scammers, who will try to con unsuspecting users. We expect to see other online transection hacks as well.
-We still believe that with proper maintenance, the efficiency will outweigh the risk.
+We still believe that with proper maintenance, the efficiency will outweigh the risk.  
+## Chapter 2  
+### Overall Description  
+The main aim of "Crowd Funding" is to create a secure link between the donors and the helpless family or person. We have a lot of valuable options here that will assist the Seeker in a number of ways. We're also attempting to construct a simple/user-friendly interface for those who are unfamiliar with websites and web materials. This initiative would enhance the quality of life. We've combined a few ideas here.
+
+Like fundraising management, user usability (a donor can see his total contribution and the input of the person he helped), and better user experience (those needing support from others can post their issue with some facts so they can quickly get help from a donor). We are all conscious that life is a tough place. Some people are having a lot of trouble with their medical problems, and as well as other critical issues. They may use this forum to obtain assistance from people who really want to support others. That, we assume, would be extremely beneficial to our users. We are confident in our abilities, despite the fact that we are new to this. We assume that this application would usher in a revolution for Bangladesh's generous and Seeker people.
+
+
+
  
 
 
