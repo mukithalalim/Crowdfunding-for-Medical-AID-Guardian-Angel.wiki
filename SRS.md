@@ -100,7 +100,39 @@ There are a few inevitable limitations that have been taken into consideration w
 * User using a relevant operating system which supports suitable internet connection. 
 * The user using any sort of devices such as a smartphone, desktop or a laptop to connect with our Crowdfunding Medical Aid web application.
 * The ability of the Donor and Helpless Person to view their history of donations. 
-* Due to the fact that it is a virtual online donation platform, there is a chance that people will be able to donate more.
+* Due to the fact that it is a virtual online donation platform, there is a chance that people will be able to donate more.  
+## Chapter 3  
+### Requirements  
+**Specific Requirements **
+
+There are mainly two types of requirements. 
+* Functional Requirements 
+* Non-Functional Requirements  
+### 3.1	Functional Requirements
+
+
+The web application has two types of users (consumer based). The normal users:  The Donor, who want to donate money to help the helpless people and the seeker, who requires money for several reasons. Lastly the admin users or the super keys. 
+
+**System features:**
+
+**Sign-up:**
+
+As a user,
+I want to register my identity 
+So that I can use all the features of this web application.
+
+Confirmation/ Acceptance: 
+* User (Donor / Seeker) has to input of his/ her identity (user id, full name, email, password, phone no, address, age, gender, etc.). 
+* User (Donor) can set their occupation, financial status. 
+* User (Donor) can link their bank account to their account.  
+* User (Seeker) can set his/her occupation, financial status. 
+* User (Both) have to input one unique user id and password.
+* If the registration information doesn’t match all the criteria, the user won’t be able to register. 
+* After the registration, the user will get a confirmation email to the provided email. 
+* User can also be signed up through a google/ Facebook account, but have to verify after registration.
+* After successful registration, the user can avail themselves of the designated features of the web application. 
+
+
  
 
 
