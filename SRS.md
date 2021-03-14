@@ -92,7 +92,17 @@ There are a few inevitable limitations that have been taken into consideration w
 * Chances of fraudulent behavior from the users asking for donations pretending to be helpless or incapable. 
 * Possibilities of Cyberattacks by Cybercriminals.
 * Possible technical problems endured during online payments. 
-* Security and Identity Theft Concerns. 
+* Security and Identity Theft Concerns.  
+### 2.5	Assumptions
+
+
+* Use of adequate English communication skills of the user, since multiple languages support, is not available.
+* User using a relevant operating system which supports suitable internet connection. 
+* The user using any sort of devices such as a smartphone, desktop or a laptop to connect with our Crowdfunding Medical Aid web application.
+* The ability of the Donor and Helpless Person to view their history of donations. 
+* Due to the fact that it is a virtual online donation platform, there is a chance that people will be able to donate more.
+ 
+
 
 
 
