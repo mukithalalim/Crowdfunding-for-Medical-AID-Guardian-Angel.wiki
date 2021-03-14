@@ -1,1 +1,1 @@
-[SRS](https://github.com/mukithalalim/Guardian-Angel/blob/main/CSE327-Guardian%20Angel%20-SRS%20final.pdf)
+SRS: [[PDF|https://github.com/mukithalalim/Guardian-Angel/blob/main/CSE327-Guardian%20Angel%20-SRS%20final.pdf]]
