@@ -31,14 +31,14 @@
 * (MH) will look into the API integration.
 * (FJ), (MA), (MH) and (AH) will look into payment gateway.  
 
-### Action	        Allocated team member(s)	        Deadline  
+### Action	    Allocated team member(s)	        Deadline  
 
-* Action-1	         ( AH )	                       27/03/2021
-* Action-2	     ( MH, FJ, AH )	               03/04/2021
-* Action-3	        ( AH )	                       10/04/2021
-* Action-4	 ( FJ, MA, MH, AH )	               17/04/2021
-* Action-5	        ( MA )	                       24/04/2021
-* Action-6	      ( FJ, MH )	                1/05/2021
-* Action-7	        ( MH )	                        8/05/2021
-* Action-8	  ( FJ, MA, MH, AH )	               15/05/2021
+* Action-1	           ( AH )	               19/03/2021
+* Action-2	       ( MH, FJ, AH )	               19/03/2021
+* Action-3	           ( AH )	               16/03/2021
+* Action-4	     ( FJ, MA, MH, AH )	               19/03/2021
+* Action-5	           ( MA )	               20/03/2021
+* Action-6	         ( FJ, MH )	               19/03/2021
+* Action-7	           ( MH )	               19/03/2021
+* Action-8	     ( FJ, MA, MH, AH )	               20/03/2021
 
