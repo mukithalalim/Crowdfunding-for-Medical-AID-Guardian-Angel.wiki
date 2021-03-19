@@ -16,14 +16,14 @@ End Time: 12:13 AM
 ## Actions
 
 * (AH) will look into the weekly-based work plans. 
-* (MA) will look into the UI/UX design of the project.
+* (MA), (FJ), (AH), (MH) will look into the UI/UX design of the project homepage.
 * (FJ) and (MH) will look into the tools/library (for implementation purposes) that the team will be using in the project.
 * (FJ), (AH), (MH), (MA) will work and look into the database connections on MySQL
 
 ## Action	    Allocated team member(s)	        Deadline  
 
 * Action-1	           ( AH )	               20/03/2021
-* Action-2	       ( MH, FJ, AH )	               28/03/2021
-* Action-3	     ( FJ, MA, MH, AH )	               28/03/2021
-* Action-4	           ( AH )	               28/03/2021
+* Action-2	     ( MA, FJ, AH, MH )	               28/03/2021
+* Action-3	         ( FJ, MH )	               28/03/2021
+* Action-4	     ( FJ, AH, MH, MA )	               28/03/2021
 
