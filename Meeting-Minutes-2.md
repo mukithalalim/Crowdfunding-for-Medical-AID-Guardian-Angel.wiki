@@ -1,18 +1,29 @@
 Date/Location: 19-March-2021, LOCATION – Google-meet
+
 Attendees: Mahin Asef (MA), Md. Mukith Al Alim (MH), Ferdousi Jamal Uddin (FJ), Ashddin Huq (AH).
+
 Start Time: 11:43 PM
+
 End Time: 12:13 AM
 
-Decisions
-=======
-* Decision about the weekly-based work plans.
-* Decision about the UI/UX design of the project.
-* Decision about the tools/library (for implementation purposes) that the team will use in the project.
-* We will look into the database connections as well as work on it using MySQL. 
+## Decisions
 
-Actions
-=======
+* Decisions about the weekly-based work plans.
+* Decisions about the UI/UX design of our project homepage.
+* Decisions about the tools/library (for implementation purposes) that the team will be using in the project.
+* We will look into the database connections, as well as work on it using MySQL. 
+
+## Actions
+
 * (AH) will look into the weekly-based work plans. 
 * (MA) will look into the UI/UX design of the project.
-* (FJ) and (MH) will look into the tools/library (for implementation purposes) that the team will use in the project.
+* (FJ) and (MH) will look into the tools/library (for implementation purposes) that the team will be using in the project.
 * (FJ), (AH), (MH), (MA) will work and look into the database connections on MySQL
+
+## Action	    Allocated team member(s)	        Deadline  
+
+* Action-1	           ( AH )	               20/03/2021
+* Action-2	       ( MH, FJ, AH )	               28/03/2021
+* Action-3	     ( FJ, MA, MH, AH )	               28/03/2021
+* Action-4	           ( AH )	               28/03/2021
+
