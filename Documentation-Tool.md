@@ -37,6 +37,7 @@ For a great “introduction” to writing docs in general – the whys and hows,
 Write the docs, written by Eric Holscher.
 
 **Setting up the documentation sources**
+
 The root directory of a Sphinx collection of plain-text document sources is called
 the source directory. This directory also contains the Sphinx configuration file
 conf.py, where you can configure all aspects of how Sphinx reads your sources and
@@ -54,3 +55,9 @@ Earlier we mentioned that the conf.py file controls how Sphinx processes your do
 The config values that you probably want to change are already put into the conf.py by sphinx-quickstart and initially commented out (with standard Python syntax: a # comments the rest of the line). To change the default value, remove the hash sign and modify the value. To customize a config value that is not automatically added by sphinx-quickstart, just add an additional assignment.
 
 Keep in mind that the file uses Python syntax for strings, numbers, lists and so on. The file is saved in UTF-8 by default, as indicated by the encoding declaration in the first line.
+
+### Sites that used Sphnix(Example): 
+https://docs.aiohttp.org/en/stable/ https://alabaster.readthedocs.io/en/latest/ 
+
+### Reference:
+https://www.sphinx-doc.org/en/master/
