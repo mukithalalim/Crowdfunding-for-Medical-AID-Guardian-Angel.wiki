@@ -4,7 +4,7 @@
 * 	Classname in PascalCase.
 * 	Constants capitalized.
 * 	Use single quotes for strings, or a double quote if the string contains a single quote. Don’t waste time doing unrelated refactoring of existing code to conform to this style.
-* 	Use camelCase for a variable, not underscore. PascalCase for function and method names (i.e. trustFund not trust_fund)
+* 	Use camelCase for a variable, not underscore. PascalCase for function and method names (i.e. trustFund not trust_fund) .
 
 # Indentation/Space
 * 	Use 4 spaces for indentation (Python 3 disallows mixing the use of tabs and spaces for indentation)
