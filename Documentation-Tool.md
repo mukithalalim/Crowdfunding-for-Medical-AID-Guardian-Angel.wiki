@@ -1,15 +1,16 @@
 ## Sphinx: 
-Sphinx is by far the best and most used documentation generator for Python.As it supports reStructuredText in docstrings and produces a HTML output with a clean visual style. In a range of languages it gives facilities for documentation of software projects.
+Sphinx is by far the best and most used documentation generator for Python. As it supports reStructuredText in docstrings and produces an HTML output with a clean visual style. In a range of languages, it gives facilities for documentation of software projects.
 
 
 ### The highlighted features of Sphinx:
-*    Output formats: HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, manual pages, plain text
-*    Extensive cross-references: semantic markup and automatic links for functions, classes, citations, glossary terms and similar pieces of information
-*    Hierarchical structure: easy definition of a document tree, with automatic links to siblings, parents and children
-*    Automatic indices: general index as well as a language-specific module indices
-*    Code handling: automatic highlighting using the Pygments highlighter
-*    Extensions: automatic testing of code snippets, inclusion of docstrings from Python modules (API docs), and more
-*    Contributed extensions: more than 50 extensions contributed by users in a second repository; most of them installable from PyPI
+
+*    **Output formats:** HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, manual pages, plain text.
+*    **Extensive cross-references:** semantic markup and automatic links for functions, classes, citations, glossary terms and similar pieces of information.
+*    **Hierarchical structure:** easy definition of a document tree, with automatic links to siblings, parents and children.
+*    **Automatic indices:** general index as well as language-specific module indices.
+*    **Code handling:** automatic highlighting using the Pygments highlighter.
+*    **Extensions:** automatic testing of code snippets, the inclusion of docstrings from Python modules (API docs), and more.
+*    **Contributed extensions:** more than 50 extensions contributed by users in a second repository; most of them installable from PyPI.
 
 ### Cons of Sphinx:
 
@@ -19,7 +20,7 @@ The only con one can find is that setting it up requires a bit of configuration 
 
 Sphinx is a documentation generator or a tool that translates a set of plain text
 source files into various output formats, automatically producing cross-references,
-indices, etc. That is, if you have a directory containing a bunch of reStructuredText
+indices, etc. That is if you have a directory containing a bunch of reStructuredText
 or Markdown documents, Sphinx can generate a series of HTML files, a PDF file (via
 LaTeX), man pages and much more.
 
@@ -34,19 +35,17 @@ followed by the intro to the default markup format used by Sphinx,
 reStucturedText.
 
 For a great “introduction” to writing docs in general – the whys and hows, see also
-Write the docs, written by Eric Holscher.
+Write the Docs, written by Eric Holscher.
 
-**Setting up the documentation sources**
-
-The root directory of a Sphinx collection of plain-text document sources is called
+**Setting up the documentation sources**: The root directory of a Sphinx collection of plain-text document sources is called
 the source directory. This directory also contains the Sphinx configuration file
 conf.py, where you can configure all aspects of how Sphinx reads your sources and
 builds your documentation. 
 
 Sphinx comes with a script called sphinx-quickstart that sets up a source directory
 and creates a default conf.py with the most useful configuration values from a few
-questions it asks you. To use this, run:
-$ sphinx-quickstart
+questions it asks you. To use this, 
+run: **$ sphinx-quickstart**
 
 ### Basic configuration:
 
@@ -57,7 +56,8 @@ The config values that you probably want to change are already put into the conf
 Keep in mind that the file uses Python syntax for strings, numbers, lists and so on. The file is saved in UTF-8 by default, as indicated by the encoding declaration in the first line.
 
 ### Sites that used Sphnix(Example): 
-https://docs.aiohttp.org/en/stable/ https://alabaster.readthedocs.io/en/latest/ 
+https://docs.aiohttp.org/en/stable/ 
+https://alabaster.readthedocs.io/en/latest/ 
 
 ### Reference:
 https://www.sphinx-doc.org/en/master/
