@@ -31,7 +31,7 @@
 # View style
 * 	In Django views, the first parameter in a view function should be called request.
 
-Model style
+# Model style
 * 	Field names should be done using camelCase, method name PascalCase.
 * 	Example : class Person(models.Model): firstName = models.CharField(maxLength=20) lastName = models.CharField(maxLength=40)
 
@@ -56,12 +56,12 @@ The order of model inner classes and standard methods should be as follows (noti
 * 	Not all migration can be reversed.
 * 	Add — database= always in your migration.
 
-# Forward Migration
+### 1.   Forward Migration
 * 	python manage.py migrate appname 0002 — settings=project.settings. — database=
 * 	python manage.py migrate appname 0003 — settings=project.settings. — database=
 * 	Suppose it added all the migration 0001.py , 0002.py , 0003.py , 0004.py
 
-# Backward Migration
+### 2.   Backward Migration
 (Remove New migrations -0002.py , 0003.py , 0004.py)
 * 	python manage.py migrate appname 0001 — settings=project.settings. — database=
 
@@ -84,7 +84,7 @@ The order of model inner classes and standard methods should be as follows (noti
 * 	IDE — VS code, Pycharm
 * 	Debug — pdb
 
-References
+### References
 * 	https://www.python.org/dev/peps/pep-0008/
 * 	https://google.github.io/styleguide/pyguide.html
 * 	https://www.chromium.org/chromium-os/python-style-guidelines
