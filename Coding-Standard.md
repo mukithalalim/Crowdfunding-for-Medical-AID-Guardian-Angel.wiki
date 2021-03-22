@@ -1,1 +1,1 @@
-# Coding Standard
+## Naming Conventions:
