@@ -235,4 +235,28 @@
 2. Unsuccessful: The system has failed to find any such fraudulent profiles, in order to ban them.
 3. Exception: Stay in the same page if possible.
 
+### Title: Filter option for every post
+
+**Actor:** System
+
+**Scenario:**
+1. Few Users (Seeker) may share fake posts on the web app and if so there will be a filter option for every post, where the fake posts will be taken down.
+2. The System will ban the user from sharing such false posts. 
+3. The User cannot post anymore of the medical aid help post.
+4. The System will then remove the user’s account.
+
+**Exception:**
+1. Too many users are posting medical aid posts at the same time, causing the server to slow down.
+2. The required page is not found.
+
+**Precondition:**
+1. The user must be logged in, in order to share a medical aid post.
+2. User having devices that supports internet connectivity.
+3. The users are familiar with the web app and knows how to browse web.
+4. The users already have their accounts registered in the system.
+ 
+**Post-Condition:**
+1. Successful: The fake posts are successfully filtered or taken down.
+2. Unsuccessful: Due to network issues, the system cannot filter or take down the user’s account.
+3. Exception: Stay in the same page if possible.
 
