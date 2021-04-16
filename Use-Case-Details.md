@@ -1,4 +1,4 @@
-### Title: Sign Up 
+## Title: Sign Up 
 **Actor:** User
 
 **Scenario:**
@@ -24,7 +24,7 @@
 2. Unsuccessful: The User inputs the wrong details and experiences sign-up error and therefore stays in the same page showing an error message.
 3. Exception: Stay in the same page if possible or redirect the user to the sign-up page.  
 
-### Title: Login
+## Title: Login
 **Actor:** User
 
 **Scenario:** 
@@ -48,7 +48,7 @@
 2. Unsuccessful: Donor and Seeker experiences unsuccessful login attempt and therefore stays in the same page showing an error message.
 3. Exception: Stay in the same page if possible or redirect them to the login page.  
 
-### Title: User Profile
+## Title: User Profile
 
 **Actor:** User
 
@@ -75,7 +75,7 @@
 2. Unsuccessful: The user experiences errors while updating their information and hence cannot therefore update their user profiles.
 3. Exception: Stay in the same page if possible.
 
-### Title: Aid Request 
+## Title: Aid Request 
 
 **Actor:** User --> Seeker
 
@@ -102,7 +102,7 @@
 2. Unsuccessful: The user is unable to post their medical aid information on the web app due to server issues or poor internet connection.
 3. Exception: Stay in the same page if possible.  
 
-### Title: Post and Share
+## Title: Post and Share
 
 **Actor:** User --> Seeker
 
@@ -127,7 +127,7 @@
 2. Unsuccessful: The user is unable to post their information on the web app due to poor internet connection.
 3. Exception: Stay in the same page if possible.
 
-### Title: Donate
+## Title: Donate
 
 **Actor:** User --> Donor
 
@@ -163,7 +163,7 @@
 2. Unsuccessful: The user experiences errors while inputting information and hence cannot donate.
 3. Exception: Stay on the same page if possible.  
 
-### Title: Donation Insight
+## Title: Donation Insight
 
 **Actor:** User --> Donor
 
@@ -186,7 +186,7 @@
 2. Unsuccessful: The user cannot view the current amount of money raised due to internet problems.
 3. Exception: Stay in the same page as possible.
 
-### Title: Email notification for every login 
+## Title: Email notification for every login 
 
 **Actor:** System
 
@@ -210,7 +210,7 @@
 * The actual true user is not using the account and hence cannot verify the email id when the system sends an email notification after logging in.
 3. Exception: Stay in the same page if possible.  
 
-### Title: Banned Profile
+## Title: Banned Profile
 
 **Actor:** System 
 
@@ -235,7 +235,7 @@
 2. Unsuccessful: The system has failed to find any such fraudulent profiles, in order to ban them.
 3. Exception: Stay in the same page if possible.
 
-### Title: Filter option for every post
+## Title: Filter option for every post
 
 **Actor:** System
 
@@ -260,7 +260,7 @@
 2. Unsuccessful: Due to network issues, the system cannot filter or take down the user’s account.
 3. Exception: Stay in the same page if possible.
 
-### Title: Log Out 
+## Title: Log Out 
 
 **Actor:** User
 
