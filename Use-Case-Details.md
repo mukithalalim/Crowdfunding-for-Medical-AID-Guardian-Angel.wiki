@@ -75,4 +75,30 @@
 2. Unsuccessful: The user experiences errors while updating their information and hence cannot therefore update their user profiles.
 3. Exception: Stay in the same page if possible.
 
+### Title: Aid Request 
+
+**Actor:** User --> Seeker
+
+**Scenario:** 
+1. The Seeker enters their full name, age, phone number and house address.
+2. The seeker describes the medical help they are seeking for. 
+3. The Seeker provides a description of their medical history.
+4. The Seeker will attach their following medical records and reports.
+5. The Seeker may upload videos and images.
+6. The Donors are able to view all the aid request posts of the seekers.
+
+**Exception:**
+1. The required page is not found.
+2. User input error.
+3. Too many users uploading request aid posts at the same time, might cause server traffic and the server to slow down.
+
+**Precondition:**
+1. The user has to be logged into the system for requesting medical aid.
+2. The user has devices which support good internet connectivity.
+3. The user should be able to interact and navigate their way through the web app.
+
+**Post Condition:**
+1. Successful: The user has successfully made an aid request post and shared it on the app.
+2. Unsuccessful: The user is unable to post their medical aid information on the web app due to server issues or poor internet connection.
+3. Exception: Stay in the same page if possible.
 
