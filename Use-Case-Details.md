@@ -210,5 +210,29 @@
 * The actual true user is not using the account and hence cannot verify the email id when the system sends an email notification after logging in.
 3. Exception: Stay in the same page if possible.  
 
+### Title: Banned Profile
+
+**Actor:** System 
+
+**Scenario:** 
+1. The system searches the entire app to in search for fake and fraudulent profiles.
+2. Some users share invalid false aid posts.
+3. When the system finds such fraudulent profiles, the system bans the user for violating rules.
+4. The system then bans the profiles, prohibiting them to post anything further.
+
+**Exception:**
+1. The system searching for too many user accounts in search of fraudulent profiles at the same time, causing the server to slow down.
+2. No database connection.
+3. The required page is not found.
+
+**Precondition:**
+1. There are already many of the fake profiles registered in the system.
+2. The User has committed fraud by sharing fake medical aid posts in order to raise money.
+3. The User has violated community guideline rules.
+
+**Post-Condition:**
+1. Successful: The system has found fraudulent profiles and has successfully banned those profiles, prohibiting the user to use or post anything again.
+2. Unsuccessful: The system has failed to find any such fraudulent profiles, in order to ban them.
+3. Exception: Stay in the same page if possible.
 
 
