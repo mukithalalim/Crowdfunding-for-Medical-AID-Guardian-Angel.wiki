@@ -163,5 +163,27 @@
 2. Unsuccessful: The user experiences errors while inputting information and hence cannot donate.
 3. Exception: Stay on the same page if possible.  
 
+### Title: Donation Insight
+
+**Actor:** User --> Donor
+
+**Scenario:** 
+1. The user can view the amount of money raised of any medical aid posts.
+2. The user can view the donation goals (total money needed to raise) of any medical aid posts.
+3. The user can choose to donate by viewing any medical aid posts of their choice. 
+
+**Exception:**
+1. Required page not found.
+2. The user cannot view the accurate amount of money (in real time) raised of a medical aid post due to server issues.
+3. Too many users are checking their donation insights at the same time causing server traffic.
+
+**Precondition:** 
+1. The user has to be logged in in order to view a medical aid post.
+2. The user has devices that support good internet connectivity to view the accurate money raised for a medical aid post.
+
+**Post-condition:**
+1. Successful: The user can check and view the donation insights of any medical aid posts.
+2. Unsuccessful: The user cannot view the current amount of money raised due to internet problems.
+3. Exception: Stay in the same page as possible.
 
 
