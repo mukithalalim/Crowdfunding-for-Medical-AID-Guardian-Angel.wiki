@@ -48,5 +48,31 @@
 2. Unsuccessful: Donor and Seeker experiences unsuccessful login attempt and therefore stays in the same page showing an error message.
 3. Exception: Stay in the same page if possible or redirect them to the login page.  
 
+### Title: User Profile
+
+**Actor:** User
+
+**Scenario:**
+1. The User can add, edit and update all their information to their profile.
+2. The User can link their bank account to their profile.
+3. The Donor can view their donation history from their user profile.
+4. The Seeker can keep an eye on their donation history from their user profile.
+5. The Users can set their profile pictures by uploading images to their user profile.
+
+**Exception:**
+1. The required page is not found.
+2. Too many users using the server at the same time causing server traffic.
+3. User input error.
+
+**Precondition:**
+1. The user must have a valid email id.
+2. The User has to be logged into their accounts in order to edit or update their user profile.
+3. The Users having devices that support good internet connectivity.
+4. The Users must be able to interact with the web app well.
+
+**Post- Condition:**
+1. Successful: The user has successfully updated and added information to their user profiles. 
+2. Unsuccessful: The user experiences errors while updating their information and hence cannot therefore update their user profiles.
+3. Exception: Stay in the same page if possible.
 
 
