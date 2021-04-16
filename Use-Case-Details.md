@@ -260,3 +260,28 @@
 2. Unsuccessful: Due to network issues, the system cannot filter or take down the user’s account.
 3. Exception: Stay in the same page if possible.
 
+### Title: Log Out 
+
+**Actor:** User
+
+**Scenario:** 
+1. The seeker shares their medical aid posts.
+2. The donor donates money to a certain organization of their choice.
+3. After using their account, the user may choose to log out of their accounts by clicking on the log out button.
+4. After the user logs out, it directs them to the sign in page.
+
+**Exception:** 
+1. Required page not found
+2. No database connection
+3. If the user has trouble logging out of their accounts, an error message appears.
+4. Too many users are using the app and are trying to log out of the system at the same time, causing server traffic and hence the server slows down.
+
+**Precondition:**
+1. The users have devices which provides internet connectivity.
+2. The Users are registered and have their profiles in the system.
+3. The users are already logged into their accounts.
+
+**Post-Condition:**
+1. Successful: The User has successfully logged out of their accounts without encountering any error.
+2. Unsuccessful: The User experiences network error due to poor internet connection while logging out of their accounts and hence are unable to log out of their accounts.
+3. Exception: Stay in the same page if possible or redirect them to the log in page.
