@@ -186,4 +186,29 @@
 2. Unsuccessful: The user cannot view the current amount of money raised due to internet problems.
 3. Exception: Stay in the same page as possible.
 
+### Title: Email notification for every login 
+
+**Actor:** System
+
+**Scenario:**
+1. The user signs in to their account by entering their username and password.
+2. When the user signs into their account, the system sends an email notification for every login to the user to ensure it is the user who logged into their own account.
+
+**Exception:**
+1. The required page is not found.
+2. User input error.
+3. Too many users are logging in at the same time causing server traffic and the server to slow down.
+
+**Precondition:**
+1. The user needs to have their accounts registered in the system in order to sign into the app.
+2. The user must have a valid email id.
+
+**Post-Condition:**
+1. Successful: The System successfully sent email notification to the user every time they log into their accounts.
+2. Unsuccessful: 
+* The System faces an error while sending an email notification to the user when they log into their accounts. 
+* The actual true user is not using the account and hence cannot verify the email id when the system sends an email notification after logging in.
+3. Exception: Stay in the same page if possible.  
+
+
 
