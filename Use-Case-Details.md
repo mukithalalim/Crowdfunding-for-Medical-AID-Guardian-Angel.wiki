@@ -127,4 +127,41 @@
 2. Unsuccessful: The user is unable to post their information on the web app due to poor internet connection.
 3. Exception: Stay in the same page if possible.
 
+### Title: Donate
+
+**Actor:** User --> Donor
+
+**Scenario:** 
+1. Donor signs up by entering their name, email id, username, mobile number, password and location on the sign up page.
+2. Donor logs into their account by entering their username and password.
+3. Donor selects their convenient donation options for donating online. 
+4. Donor inputs their payment information for the payment option they have chosen.
+5. The system validates the donation details.
+6. The donor selects an organization they would like to donate to.
+7. The donor inputs the amount of money they want to donate.
+8. The system sends a CVV/CVC code to the user donating with credit or debit card.
+9. The system sends an OTP number to the user donating with Bkash or Nogod.
+10. The User then clicks on “Donate Now” option to donate to the organization they chose to donate to.
+11. The System displays a confirmation screen to the User.
+12. An email is sent to the User with the donation details.
+13. The System saves the donation information to the donor history.
+
+**Exception:**
+1. The required page is not found.
+2. User input error.
+3. Too many users using the server at the same time causing server traffic.
+
+**Precondition:**
+1. The User has to be logged into their account in order to donate.
+2. The User having devices that support good internet connectivity. 
+3. Users must have good internet connection.
+4. The User must be able to interact with the web app.
+5. The User must have a bank account in order to donate.
+
+**Post- Condition:**
+1. Successful: The user successfully entered all the valid information required and has successfully donated.
+2. Unsuccessful: The user experiences errors while inputting information and hence cannot donate.
+3. Exception: Stay on the same page if possible.  
+
+
 
