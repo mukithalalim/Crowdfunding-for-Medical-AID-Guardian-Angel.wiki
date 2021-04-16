@@ -100,5 +100,31 @@
 **Post Condition:**
 1. Successful: The user has successfully made an aid request post and shared it on the app.
 2. Unsuccessful: The user is unable to post their medical aid information on the web app due to server issues or poor internet connection.
+3. Exception: Stay in the same page if possible.  
+
+### Title: Post and Share
+
+**Actor:** User --> Seeker
+
+**Scenario:** 
+1. The seeker can upload photos and videos.
+2. The seeker can upload their various medical documents.
+3. The seeker then shares their post.
+4. The post will be visible to everyone using the app.
+
+**Exception:**
+1. The required page is not found.
+2. User input error.
+3. Too many users are posting their medical aid information at the same time, might cause server traffic and the server to slow down.
+
+**Precondition:**
+1. The user has to be logged into the system when they want to share their medical aid information posts.
+2. The user has devices which provides good internet connection.
+3. The user should be able to interact and navigate their way through the web app.
+
+**Post-Condition:**
+1. Successful: The seeker has successfully shared their medical aid information post on the web app and is visible to everyone.
+2. Unsuccessful: The user is unable to post their information on the web app due to poor internet connection.
 3. Exception: Stay in the same page if possible.
+
 
