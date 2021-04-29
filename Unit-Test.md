@@ -1,4 +1,4 @@
-# Unit testing framework - 'unittest'
+# Unit testing tool - 'unittest'
 
 Here is the details of this module:
 
