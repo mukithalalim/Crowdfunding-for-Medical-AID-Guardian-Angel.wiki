@@ -1,4 +1,4 @@
-Date/Location: 19-March-2021, LOCATION – Google-meet
+Date/Location: 29-April-2021, LOCATION – Google-meet
 
 Attendees: Ferdousi Jamal Uddin (FJ), Md. Mukith Al Alim (MH), Mahin Asef (MA).
 
@@ -22,7 +22,7 @@ End Time: 12:23 AM
 *  (MH) will work on the features including Cart Page, Aid Request Page and the Home Page.
 *  (MA) will work on the features including Donation Page, Donation Insights Page and the Home Page. 
 3. (FJ) will work on HTML CSS Bootstrap.
-4. (FJ), (MH), (MA) will all start their coding works on each of the web based app features.
+4. (FJ), (MH), (MA) will all start their coding works on each of the web based app features immediately.
 5. Tasks has already been assigned on our Trello board.
 
 
