@@ -18,9 +18,9 @@ End Time: 12:23 AM
 
 1. (FJ), (MH), (MA) will look into the design of the project homepage.
 2. (FJ), (MH), (MA) will work on their chosen features for our web based app project.
-*  (FJ) will work on the features including Login Page, Sign Up Page and the Home Page.
-*  (MH) will work on the features including Cart Page, Aid Request Page and the Home Page.
-*  (MA) will work on the features including Donation Page, Donation Insights Page and the Home Page. 
+*  (FJ) will work on the features including Login Page, Search Bar (search for donor or seeker) and the Home Page.
+*  (MH) will work on the features including Create Post, Donate Page (Cart, Payment Gateway) and the Home Page.
+*  (MA) will work on the features including User Profile, Donation Insights Page and the Home Page. 
 3. (FJ) will work on HTML CSS Bootstrap.
 4. (FJ), (MH), (MA) will all start their coding works on each of the web based app features immediately.
 5. Tasks has already been assigned on our Trello board.
