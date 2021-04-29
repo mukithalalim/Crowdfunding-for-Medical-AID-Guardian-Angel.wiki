@@ -1,5 +1,16 @@
-## Sphinx: 
-Sphinx is by far the best and most used documentation generator for Python. As it supports reStructuredText in docstrings and produces an HTML output with a clean visual style. In a range of languages, it gives facilities for documentation of software projects.
+# Documentation Tool: Sphinx: 
+Sphinx is by far the best and most used documentation generator for Python. As it supports re-structured Text in docstrings and produces an HTML output with a clean visual style. In a range of languages, it gives facilities for documentation of software projects.
+
+### Installation Process:
+
+Follow the steps shown in the YouTube Video below :
+
+Link: [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)
+
+### Using Sphinx:
+Follow the steps shown in the YouTube Video below to have an idea about how to generate documentation from python source codes using the “Sphinx” documentation tool:
+
+Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
 
 ### The highlighted features of Sphinx:
@@ -47,13 +58,6 @@ and creates a default conf.py with the most useful configuration values from a f
 questions it asks you. To use this, 
 run: **$ sphinx-quickstart**
 
-### Basic configuration:
-
-Earlier we mentioned that the conf.py file controls how Sphinx processes your documents. In that file, which is executed as a Python source file, you assign configuration values. For advanced users: since it is executed by Sphinx, you can do non-trivial tasks in it, like extending sys.path or importing a module to find out the version you are documenting.
-
-The config values that you probably want to change are already put into the conf.py by sphinx-quickstart and initially commented out (with standard Python syntax: a # comments the rest of the line). To change the default value, remove the hash sign and modify the value. To customize a config value that is not automatically added by sphinx-quickstart, just add an additional assignment.
-
-Keep in mind that the file uses Python syntax for strings, numbers, lists and so on. The file is saved in UTF-8 by default, as indicated by the encoding declaration in the first line.
 
 ### Sites that used Sphnix(Example): 
 https://docs.aiohttp.org/en/stable/ 
