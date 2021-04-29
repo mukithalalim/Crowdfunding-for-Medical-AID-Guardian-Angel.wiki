@@ -1,5 +1,3 @@
-# Meeting Agenda 2
-
 Date/Location: 29-April-2021 at 11:46 PM in Google-meet
 
 ## Information Updates/Reminders
