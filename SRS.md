@@ -1,5 +1,7 @@
  SRS: [[PDF|https://github.com/mukithalalim/Guardian-Angel/blob/main/CSE327-Guardian%20Angel%20-SRS%20final.pdf]]
 
+# Guardian Angel : Crowdfunding for Medical AID
+
 ## Chapter 1  
 ### Introduction
 Bangladesh is slowly growing as a medium income country. Our lives have drastically changed in the past thirty years. Internet had brought forth globalization, and globalization had brought forth prosperity. Yet still there is a very long way to go. Universal Healthcare is still a foreign concept to us. All of our lives would be dramatically different if we did not have to worry about our medical bills, and the medical bills of our family members. Diseases, falling ill, these are a part of every single life on this blue planet. What makes us different is that we, as a species can cure most of the deadly diseases, or vaccinate against it. And those that we cannot cure or prevent now, we will do it in the future! But healing is not free. Everything has a price. Not everyone is able to pay that price. In the western world most countries have Universal Healthcare or some sort of medical aid. We are not there yet. John F. Kennedy said in his inauguration speech, “Ask not what your country can do for you – ask what you can do for your country.” We must help ourselves first, we need to be helped first.
