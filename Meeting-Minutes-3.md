@@ -28,7 +28,7 @@ End Time: 12:23 AM
 
 ## Action Allocated team member(s) Deadline
 
-* Action-1 (FJ), (MH), (MA) 6/04/2021
-* Action-2 (FJ), (MH), (MA) 06/04/2021
-* Action-3 (FJ) 06/04/2021
-* Action-4 (FJ, MH, MA) 06/04/2021
+* Action-1 (FJ), (MH), (MA) 6/05/2021
+* Action-2 (FJ), (MH), (MA) 06/05/2021
+* Action-3 (FJ) 06/05/2021
+* Action-4 (FJ, MH, MA) 06/05/2021
