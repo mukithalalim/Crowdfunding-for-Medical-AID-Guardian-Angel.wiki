@@ -1,4 +1,4 @@
 ### Database Schema
 
-![](https://github.com/mukithalalim/Crowdfunding-for-Medical-AID-Guardian-Angel/blob/main/ERD.PNG)
+![](https://github.com/mukithalalim/Crowdfunding-for-Medical-AID-Guardian-Angel/blob/master/ERD.PNG)
 
