@@ -1,120 +1,137 @@
-# Unit testing tool - 'unittest'
-
-Here is the details of this module:
-
-Link : [Python Unit Test Module](https://docs.python.org/3/library/unittest.html)
+# Unit testing tool - 'pytest'
 
 ## Overview
 
- 
+pytest is a testing framework based on python. It is mainly used for API testing even though we can use pytest to write simple to complex tests.
 
-The unittest unit testing framework was originally inspired by JUnit and has a similar flavour as major unit testing frameworks in other languages. It supports test automation, sharing of setup and shutdown code for tests, aggregation of tests into collections, and independence of the tests from the reporting framework.
+It can run multiple tests in parallel, which reduces the execution time of the test suite and it has its own way to detect the test file and test functions automatically, if not mentioned explicitly. It allows to skip a subset of the tests during execution and allows to run a subset of the entire test suite.
 
-To achieve this, unittest supports some important concepts in an object-oriented way:
 
 ## Test fixture
 
+Software test fixtures initialize test functions. They provide a fixed baseline so that tests execute reliably and produce consistent, repeatable, results. Initialization may setup services, state, or other operating environments.
 
+pytest fixtures have explicit names and are activated by declaring their use from test functions, modules, classes, or whole projects.
 
-A test fixture represents the preparation needed to perform one or more tests, and any associated cleanup actions. This may involve, for example, creating temporary or proxy databases, directories, or starting a server process.
+Its fixtures are implemented in a modular manner, as each fixture name triggers a fixture function which can itself use other fixtures.
+
 
 ## Test case
 
 
 
-A test case is the individual unit of testing. It checks for a specific response to a particular set of inputs. unittest provides a base class, TestCase, which may be used to create new test cases.
+A test case is the individual unit of testing. It checks for a specific response to a particular set of inputs. It’s meant for leveraging existing unittest-based test suites to use pytest as a test runner and also allow to incrementally adapt the test suite to take full advantage of PYtest’s features.
+
+pytest will automatically collect unittest. TestCase subclasses and their test methods in test_*.py or *_test.py files.
 
 ## Test suite
 
-
-
 A test suite is a collection of test cases, test suites, or both. It is used to aggregate tests that should be executed together.
+
+pytest can be used with most existing test suites, but its behavior differs from other test runners such as nose or Python’s default unittest framework.
+
+pytest provides two ways to run the subset of the test suite.
+
+* It selects tests to run based on substring matching of test names
+* It selects tests groups to run based on the markers applied.
 
 ## Test runner
 
 
 
-A test runner is a component that orchestrates the execution of tests and provides the outcome to the user. The runner may use a graphical interface, a textual interface, or return a special value to indicate the results of executing the tests.
+A test runner is a component which orchestrates the execution of tests and provides the outcome to the user.
+
+py.test defines its own test-framework but only its own runner is capable of running its tests.
+
+Although pytest-runner is typically used to add pytest test runner support to maintained packages, pytest-runner may also be used to create standalone tests.
 
 ### Basic Example:
-The unittest module provides a rich set of tools for constructing and running tests. This section demonstrates that a small subset of the tools suffices to meet the needs of most users.
+The pytest module provides a rich set of tools for constructing and running tests.
 
-**Here is a short script to test three-string methods:**
+Here is an example of pytest unit test where it shows a wallet application that enables its users to add or spend money in the wallet. It will be modeled as a class with two instance methods: spend_cash and add_cash.
 
 
- 
- `import unittest`
 
- `class TestStringMethods(unittest.TestCase):`
+    test_wallet.py
 
-    def test_upper(self):
-        self.assertEqual('foo'.upper(), 'FOO')
+    import pytest
+    from wallet import Wallet, InsufficientAmount
 
-    def test_isupper(self):
-        self.assertTrue('FOO'.isupper())
-        self.assertFalse('Foo'.isupper())
 
-    def test_split(self):
-        s = 'hello world'
-        self.assertEqual(s.split(), ['hello', 'world'])
-        # check that s.split fails when the separator is not a string
-        with self.assertRaises(TypeError):
-            s.split(2)
+    def test_default_initial_amount():
+       wallet = Wallet()
+       assert wallet.balance == 0
 
-    if __name__ == '__main__':
-         unittest.main()
+    def test_setting_initial_amount():
+       llet = Wallet(100)
+       assert wallet.balance == 100
+
+    def test_wallet_add_cash():
+       wallet = Wallet(10)
+       wallet.add_cash(90)
+       assert wallet.balance == 100
+
+    def test_wallet_spend_cash():
+       wallet = Wallet(20)
+       wallet.spend_cash(10)
+       assert wallet.balance == 10
+
+    def test_wallet_spend_cash_raises_exception_on_insufficient_amount():
+       wallet = Wallet()
+       with pytest.raises(InsufficientAmount):
+           wallet.spend_cash(100)
+
 
 ## Usage
 
-* Import unittest
+* Import pytest
 * Test name must start with test_
 * From terminal run command: python file_name.py
+
 
 ### Testing these methods:
 
    
-    def add(x, y):
-        return x + y
+    algo.py
+
+    def max(values):
+
+     _max = values[0]
+
+     for val in values:
+         if val > _max:
+             _max = val
+
+     return _max
 
 
-    def subtract(x, y):
-        return x - y
+     def min(values):
 
+             _min = values[0]
 
-    def multiply(x, y):
-        return x * y
+         for val in values:
+             if val < _min:
+                 _min = val
 
-
-    def divide(x, y):
-        if y == 0:
-             raise ValueError('Can not divide by zero!')
-        return x / y
+     return _min
+  
 
 ### Test Class
 
 
-  `import unittest`
+      import algo
+      import pytest
 
-  `import calc`
+      @pytest.mark.skip
+      
+       def test_min():
+           values = (2, 3, 1, 4, 6)
 
-  `class TestCalc(unittest.TestCase):`
+           val = algo.min(values)
+           assert val == 1
 
-    def test_add(self):
-        self.assertEqual(calc.add(10, 20), 30)
-        self.assertEqual(calc.add(-5, 15), 10)
+       def test_max():
+           values = (2, 3, 1, 4, 6)
 
-    def test_subtract(self):
-        self.assertEqual(calc.subtract(50, 30), 20)
-        self.assertEqual(calc.subtract(5, 15), -10)
-
-    def test_multiply(self):
-        self.assertEqual(calc.multiply(10, 20), 200)
-        self.assertEqual(calc.multiply(3, -9), -27)
-
-    def test_divide(self):
-        self.assertEqual(calc.divide(50, 10), 5)
-        self.assertEqual(calc.divide(28, 4), 7)
-
-
-    if __name__ == '__main__':
-         unittest.main()
+       val = algo.max(values)
+            assert val == 6
